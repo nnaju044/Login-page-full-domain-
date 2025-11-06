@@ -1,0 +1,80 @@
+
+
+/* Navbar */
+.navbar {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  padding: 15px 30px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+}
+
+.navbar .logo {
+  font-size: 22px;
+  color: #0984e3;
+  font-weight: 600;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.navbar ul li a {
+  text-decoration: none;
+  color: #2d3436;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.navbar ul li a:hover {
+  color: #0984e3;
+}
+
+/* Welcome Box */
+.welcome-box {
+  background: #fff;
+  border-radius: 12px;
+  padding: 50px 30px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.welcome-box h1 {
+  color: #2d3436;
+  margin-bottom: 15px;
+}
+
+.welcome-box p {
+  color: #636e72;
+  margin-bottom: 25px;
+  font-size: 16px;
+}
+
+.welcome-box .logout-btn {
+  display: inline-block;
+  background-color: #0984e3;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.welcome-box .logout-btn:hover {
+  background-color: #74b9ff;
+}
+
+/* Center page */
+.home-container {
+  width: 100%;
+  max-width: 800px;
+  min-width: 320px;
+  margin: auto;
+}
+
